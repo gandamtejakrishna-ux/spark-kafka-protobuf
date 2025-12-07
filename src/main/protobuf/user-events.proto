@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message UserEvent {
+  string userId = 1;
+  string action = 2;
+  double value  = 3;
+}
